@@ -102,7 +102,7 @@
     "webpack-cli": "^5.1.4",
     "webpack-dev-server": "5.2.2",
     "webpack-preprocessor": "^0.1.12",
-    "xlsx": "^0.17.5",
+    "xlsx": "^0.18.5",
     "rimraf": "^5.0.5"
   },
   "files": [
